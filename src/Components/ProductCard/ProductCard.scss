@@ -1,0 +1,329 @@
+.product-card {
+  width: 100%;
+  max-width: 320px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  font-family: "regular";
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+
+    .product-image {
+      transform: scale(1.08);
+    }
+  }
+
+  // Image section
+  .image-section {
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .image-wrapper {
+    width: 100%;
+    aspect-ratio: 3/4;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+  }
+
+  .product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s cubic-bezier(0.33, 1, 0.68, 1);
+    will-change: transform;
+  }
+
+  // Discount badge
+  .discount-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: linear-gradient(135deg, #ff4757, #ff3838);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(255, 56, 56, 0.25);
+    z-index: 2;
+    animation: pulse 2s infinite;
+  }
+
+  // Image navigation dots
+  .image-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.95);
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: none;
+      background-color: #ddd;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      padding: 0;
+
+      &:hover {
+        background-color: #aaa;
+        transform: scale(1.3);
+      }
+
+      &.active {
+        background-color: #c29b69;
+        width: 20px;
+        border-radius: 10px;
+      }
+    }
+  }
+
+  // Product info section
+  .product-info {
+    padding: 16px 18px;
+  }
+
+  .product-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 0.8rem;
+
+    .brand {
+      color: #666;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .code {
+      color: #888;
+      font-size: 0.75rem;
+    }
+  }
+
+  .product-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #231f20;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+  }
+
+  .product-description {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 14px;
+    line-height: 1.5;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+  }
+
+  // Pricing section
+  .pricing {
+    margin-bottom: 16px;
+
+    .price-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+
+    .old-price {
+      font-size: 0.9rem;
+      color: #999;
+      text-decoration: line-through;
+      text-decoration-thickness: 2px;
+      text-decoration-color: #ff4757;
+    }
+
+    .new-price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #c29b69;
+      text-shadow: 0 2px 4px rgba(194, 155, 105, 0.1);
+    }
+
+    .single-price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #231f20;
+    }
+
+    .discount-text {
+      display: block;
+      font-size: 0.8rem;
+      color: #ff4757;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+  }
+
+  // Add to cart button
+  .add-to-cart-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #c29b69 0%, #a88552 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    font-family: "regular";
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    &:hover {
+      background: linear-gradient(135deg, #a88552 0%, #8f6e3c 100%);
+      box-shadow: 0 6px 15px rgba(194, 155, 105, 0.3);
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}
+
+// Animation for discount badge pulse
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 56, 56, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(255, 56, 56, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 56, 56, 0);
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .product-card {
+    max-width: 100%;
+
+    .product-title {
+      font-size: 1rem;
+      min-height: 36px;
+    }
+
+    .new-price {
+      font-size: 1.15rem;
+    }
+
+    .add-to-cart-btn {
+      padding: 10px 16px;
+      font-size: 0.9rem;
+    }
+  }
+}
+// Add to your existing .pricing section
+.pricing {
+  margin-bottom: 16px;
+
+  .price-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+
+  .old-price {
+    font-size: 0.9rem;
+    color: #999;
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #ff4757;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    .price-icon {
+      filter: grayscale(70%) opacity(0.7);
+      width: 14px;
+      height: 14px;
+    }
+  }
+
+  .new-price {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #c29b69;
+    text-shadow: 0 2px 4px rgba(194, 155, 105, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    .price-icon {
+      width: 18px;
+      height: 18px;
+      filter: brightness(0.9) saturate(1.2);
+    }
+  }
+
+  .single-price {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #231f20;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    .price-icon {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .discount-text {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.8rem;
+    color: #ff4757;
+    font-weight: 600;
+    margin-top: 2px;
+
+    .price-icon.small {
+      width: 12px;
+      height: 12px;
+      opacity: 0.8;
+    }
+  }
+
+  // Style for the price icon image
+  .price-icon {
+    display: inline-block;
+    vertical-align: middle;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}

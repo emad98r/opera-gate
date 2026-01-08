@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "400";
+}
+:root {
+  --dark-color: #231f20;
+  --light-color: #f8f8f8;
+  --main-color: #c29b69;
+}
+
+// fonts -------------------
+@font-face {
+  font-family: "400";
+  src: url("./assets/Font/Cairo/Cairo-Regular.ttf");
+}
+
+html {
+  scroll-behavior: smooth;
+}
+*:focus {
+  outline: none;
+}

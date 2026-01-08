@@ -1,0 +1,43 @@
+.ticker {
+  width: 100%;
+  background: var(--main-color);
+  overflow: hidden;
+  border-top: 2px solid var(--main-color);
+  border-bottom: 2px solid var(--main-color);
+  direction: rtl;
+  white-space: nowrap;
+  font-family: "regular";
+  background-color: #c29b69;
+  color: #f8f8f8;
+}
+
+/* RIGHT → RIGHT infinite loop */
+.ticker__track {
+  display: inline-flex;
+  transform: translateX(0); /* Start fully on the right */
+  animation: tickerLoopRTL 25s linear infinite;
+  animation-fill-mode: both; /* Start immediately */
+}
+
+.ticker__item {
+  font-size: 1.2rem;
+  padding: 12px 2rem;
+  color: var(--light-color);
+}
+
+/* Moves the whole strip to the RIGHT infinitely */
+@keyframes tickerLoopRTL {
+  0% {
+    transform: translateX(0); /* Start at right */
+  }
+  100% {
+    transform: translateX(50%); /* Move further right */
+  }
+}
+
+@media (max-width: 600px) {
+  .ticker__item {
+    font-size: 1rem;
+    padding: 10px 1.5rem;
+  }
+}

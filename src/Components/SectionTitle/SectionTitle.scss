@@ -1,0 +1,139 @@
+.section-title-wrapper {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 60px;
+
+  .section-header {
+    .section-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: #c29b69;
+      margin-bottom: 16px;
+      position: relative;
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-family: "regular";
+
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: -12px;
+        right: 50%;
+        transform: translateX(50%);
+        width: 140px;
+        height: 5px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          #c29b69 50%,
+          transparent 100%
+        );
+        border-radius: 3px;
+      }
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: #636e72;
+      max-width: 600px;
+      margin: 30px auto 0;
+      line-height: 1.7;
+      padding: 0 20px;
+      font-family: "regular";
+    }
+
+    .header-decoration {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 40px;
+
+      .decoration-line {
+        width: 80px;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(194, 155, 105, 0.4) 50%,
+          transparent 100%
+        );
+      }
+
+      .decoration-dot {
+        width: 12px;
+        height: 12px;
+        background: #c29b69;
+        border-radius: 50%;
+        position: relative;
+        animation: circlePulse 2s infinite ease-in-out;
+
+        &::before {
+          content: "";
+          position: absolute;
+          inset: -4px;
+          border: 2px solid rgba(194, 155, 105, 0.2);
+          border-radius: 50%;
+        }
+      }
+    }
+  }
+
+  // Animation
+  @keyframes circlePulse {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.2);
+      opacity: 0.8;
+    }
+  }
+
+  // Responsive adjustments
+  @media (max-width: 1200px) {
+    .section-header {
+      .section-title {
+        font-size: 3rem;
+      }
+
+      .section-subtitle {
+        font-size: 1.2rem;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    margin-bottom: 40px;
+
+    .section-header {
+      .section-title {
+        font-size: 2.5rem;
+      }
+
+      .section-subtitle {
+        font-size: 1.1rem;
+        padding: 0 15px;
+      }
+
+      .header-decoration {
+        margin-top: 30px;
+
+        .decoration-line {
+          width: 60px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    .section-header {
+      .section-title {
+        font-size: 2.2rem;
+      }
+    }
+  }
+}

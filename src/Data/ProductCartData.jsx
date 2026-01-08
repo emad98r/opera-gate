@@ -1,0 +1,58 @@
+export const products = [
+  {
+    id: 1,
+    title: "عباية فاخرة مطرزة",
+    description: "خامة عالية – قصّة راقية – لمسة فخامة",
+    oldPrice: 320,
+    newPrice: 249,
+    images: [
+      "/src/assets/Images/p1.jpg",
+      "/src/assets/Images/p2.jpg",
+      "/src/assets/Images/p3.jpg",
+      "/src/assets/Images/p4.jpg",
+      "/src/assets/Images/p5.jpg",
+    ],
+  },
+  {
+    id: 2,
+    title: "عباية كلاسيكية بسيطة",
+    description: "تصميم يوازن بين البساطة والفخامة",
+    oldPrice: 299,
+    newPrice: 219,
+    images: [
+      "/src/assets/Images/p1.jpg",
+      "/src/assets/Images/p2.jpg",
+      "/src/assets/Images/p3.jpg",
+      "/src/assets/Images/p4.jpg",
+      "/src/assets/Images/p5.jpg",
+    ],
+  },
+  {
+    id: 3,
+    title: "عباية رسمية يومية",
+    description: "مناسبة للعمل والمناسبات",
+    oldPrice: 350,
+    newPrice: 279,
+    images: [
+      "/src/assets/Images/p1.jpg",
+      "/src/assets/Images/p2.jpg",
+      "/src/assets/Images/p3.jpg",
+      "/src/assets/Images/p4.jpg",
+      "/src/assets/Images/p5.jpg",
+    ],
+  },
+  {
+    id: 4,
+    title: "عباية فاخرة مطرزة",
+    description: "خامة عالية – قصّة راقية – لمسة فخامة",
+    oldPrice: 300,
+    newPrice: 259,
+    images: [
+      "/src/assets/Images/p1.jpg",
+      "/src/assets/Images/p2.jpg",
+      "/src/assets/Images/p3.jpg",
+      "/src/assets/Images/p4.jpg",
+      "/src/assets/Images/p5.jpg",
+    ],
+  },
+];
